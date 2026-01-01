@@ -1,0 +1,24 @@
+23
+24E:\typescript\5-app\dist134116026897405846 1
+30E:\typescript\5-app\index.html134116018550828025 0
+23E:\typescript\5-app\src134116022599530482 1
+32E:\typescript\5-app\node_modules134116026611372497 1
+51E:\typescript\5-app\node_modules\.package-lock.json134116026611372497 0
+37E:\typescript\5-app\package-lock.json134116026611362390 0
+32E:\typescript\5-app\package.json134116026611316942 0
+32E:\typescript\5-app\src\index.ts134116019035519272 0
+33E:\typescript\5-app\tsconfig.json134112553824839098 0
+31E:\typescript\5-app\src\User.ts134116027634065272 0
+38E:\typescript\5-app\node_modules\faker134116026611243450 1
+52E:\typescript\5-app\node_modules\faker\.eslintignore134116026611118374 0
+48E:\typescript\5-app\node_modules\faker\.eslintrc134116026611155533 0
+48E:\typescript\5-app\node_modules\faker\Readme.md134116026611228166 0
+53E:\typescript\5-app\node_modules\faker\.gitattributes134116026611175517 0
+46E:\typescript\5-app\node_modules\faker\.github134116026611253493 1
+50E:\typescript\5-app\node_modules\faker\.travis.yml134116026611233311 0
+48E:\typescript\5-app\node_modules\faker\.versions134116026611187806 0
+42E:\typescript\5-app\dist\5-app.34df32e0.js134116026897355843 0
+51E:\typescript\5-app\node_modules\faker\package.json134116026611214587 0
+58E:\typescript\5-app\node_modules\faker\.github\FUNDING.yml134116026611263513 0
+46E:\typescript\5-app\dist\5-app.34df32e0.js.map134116026897395848 0
+35E:\typescript\5-app\dist\index.html134116026897074063 0
